@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to PropFinder Pro</title>
+  <style>
+    :root {
+      --primary-color: #0066cc;
+      --primary-dark: #004c99;
+      --text-color: #333333;
+      --light-gray: #f8f9fa;
+      --border-color: #dee2e6;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text-color);
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    
+    .logo {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 20px;
+    }
+    
+    h1 {
+      color: var(--primary-color);
+      margin-bottom: 10px;
+    }
+    
+    .tagline {
+      font-size: 18px;
+      color: #666;
+      margin-bottom: 30px;
+    }
+    
+    .card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      padding: 25px;
+      margin-bottom: 25px;
+    }
+    
+    h2 {
+      color: var(--primary-color);
+      margin-top: 0;
+      margin-bottom: 15px;
+    }
+    
+    ul {
+      padding-left: 25px;
+    }
+    
+    li {
+      margin-bottom: 8px;
+    }
+    
+    .steps {
+      counter-reset: step-counter;
+      list-style-type: none;
+      padding-left: 10px;
+    }
+    
+    .steps li {
+      position: relative;
+      padding-left: 40px;
+      margin-bottom: 20px;
+    }
+    
+    .steps li::before {
+      content: counter(step-counter);
+      counter-increment: step-counter;
+      position: absolute;
+      left: 0;
+      top: 0;
+      background-color: var(--primary-color);
+      color: white;
+      font-weight: bold;
+      border-radius: 50%;
+      width: 28px;
+      height: 28px;
+      line-height: 28px;
+      text-align: center;
+    }
+    
+    .cta {
+      text-align: center;
+      margin-top: 30px;
+    }
+    
+    .button {
+      display: inline-block;
+      background-color: var(--primary-color);
+      color: white;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-weight: bold;
+      transition: background-color 0.2s;
+    }
+    
+    .button:hover {
+      background-color: var(--primary-dark);
+    }
+    
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-color);
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="icons/icon128.png" alt="PropFinder Pro logo" class="logo">
+    <h1>Welcome to PropFinder Pro</h1>
+    <p class="tagline">Transform how you analyze real estate investments on Zillow</p>
+  </header>
+  
+  <div class="card">
+    <h2>What PropFinder Pro Does</h2>
+    <p>PropFinder Pro is a powerful Chrome extension that enhances your Zillow browsing experience by adding real-time investment analysis to property listings. It helps you:</p>
+    <ul>
+      <li>Calculate key investment metrics like cash flow, cap rate, and cash-on-cash return</li>
+      <li>Customize assumptions for mortgages and operating expenses</li>
+      <li>Make data-driven decisions about potential real estate investments</li>
+      <li>Save time by seeing the numbers right on the property listing page</li>
+    </ul>
+  </div>
+  
+  <div class="card">
+    <h2>How to Use PropFinder Pro</h2>
+    <ol class="steps">
+      <li><strong>Browse to any property on Zillow</strong><br>Navigate to a property details page on Zillow.com</li>
+      <li><strong>View the investment analysis</strong><br>PropFinder Pro automatically adds investment metrics to the property facts section</li>
+      <li><strong>Update property details</strong><br>Enter estimated monthly income and repair costs in the input fields</li>
+      <li><strong>Customize your assumptions</strong><br>Click the PropFinder Pro icon in your toolbar to adjust mortgage terms and expense ratios</li>
+    </ol>
+  </div>
+  
+  <div class="cta">
+    <a href="https://www.zillow.com" class="button">Try It Now on Zillow</a>
+  </div>
+  
+  <footer>
+    <p>PropFinder Pro v1.0.0 | ©2025 Your Company Name</p>
+  </footer>
+</body>
+</html>

@@ -1,32 +1,46 @@
 {
   "manifest_version": 3,
   "name": "PropFinder Pro",
-  "version": "1.0",
-  "description": "Analyzes Zillow listings for investment potential",
+  "version": "1.0.0",
+  "description": "Analyzes Zillow property listings to calculate key investment metrics like cash flow, cap rate, and ROI",
+  "author": "Your Name",
   "permissions": [
-    "activeTab",
     "storage"
   ],
   "host_permissions": [
-    "https://www.zillow.com/*"
-  ],
-  "optional_permissions": [
-    "scripting"
+    "https://*.zillow.com/*"
   ],
   "action": {
     "default_popup": "popup.html",
     "default_icon": {
-      "128": "icon128_transparent.png"
+      "128": "icons/icon128.png"
     }
+  },
+  "icons": {
+    "128": "icons/icon128.png"
   },
   "content_scripts": [
     {
       "matches": [
-        "https://*.zillow.com/*"
+        "https://www.zillow.com/*"
       ],
       "js": [
         "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "icons/*.png"
+      ],
+      "matches": [
+        "https://www.zillow.com/*"
       ]
     }
-  ]
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
 }
